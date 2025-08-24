@@ -67,8 +67,11 @@ dependencies {
 
     //Room
     implementation(libs.androidx.room.runtime)
-    // Use Kotlin Symbol Processing (KSP)
+    //Use Kotlin Symbol Processing (KSP)
     ksp(libs.androidx.room.compiler)
-    // optional - Kotlin Extensions and Coroutines support for Room
+    //Optional - Kotlin Extensions and Coroutines support for Room
     implementation(libs.androidx.room.ktx)
+
+    //Navigation library
+    implementation(libs.androidx.navigation.compose)
 }
